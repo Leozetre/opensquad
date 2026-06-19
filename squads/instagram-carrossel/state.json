@@ -1,0 +1,16 @@
+{
+  "squad": "instagram-carrossel",
+  "status": "done",
+  "step": { "current": 13, "total": 13, "label": "completed" },
+  "agents": [
+    { "id": "rafael-radar", "name": "Rafael Radar", "icon": "🔍", "status": "done", "deliverTo": null, "desk": { "col": 1, "row": 1 } },
+    { "id": "beatriz-briefing", "name": "Beatriz Briefing", "icon": "📋", "status": "done", "deliverTo": null, "desk": { "col": 2, "row": 1 } },
+    { "id": "carlos-carrossel", "name": "Carlos Carrossel", "icon": "✍️", "status": "done", "deliverTo": null, "desk": { "col": 3, "row": 1 } },
+    { "id": "debora-design", "name": "Débora Design", "icon": "🎨", "status": "done", "deliverTo": null, "desk": { "col": 1, "row": 2 } },
+    { "id": "renata-revisao", "name": "Renata Revisão", "icon": "✅", "status": "done", "deliverTo": null, "desk": { "col": 2, "row": 2 } },
+    { "id": "paulo-publisher", "name": "Paulo Publisher", "icon": "🚀", "status": "done", "deliverTo": null, "desk": { "col": 3, "row": 2 } }
+  ],
+  "handoff": null,
+  "startedAt": "2026-06-01T13:29:00Z",
+  "updatedAt": "2026-06-04T00:00:00Z"
+}

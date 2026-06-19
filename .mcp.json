@@ -1,8 +1,8 @@
 {
   "mcpServers": {
     "playwright": {
-      "command": "npx",
-      "args": ["@playwright/mcp@latest", "--config", "_opensquad/config/playwright.config.json"]
+      "command": "/Users/leonardogomesnegrao/.local/node/bin/node",
+      "args": ["/Users/leonardogomesnegrao/.local/node/bin/npx", "@playwright/mcp@latest", "--config", "_opensquad/config/playwright.config.json"]
     }
   }
 }

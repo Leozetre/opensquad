@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Posts Tweet — @euleonegrao</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: #1a1a1a;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      padding: 40px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 40px;
+    }
+
+    h1 {
+      color: #fff;
+      font-size: 16px;
+      font-weight: 500;
+      opacity: 0.5;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    .grid {
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+      align-items: center;
+      width: 100%;
+    }
+
+    /* ── Tweet Card ── */
+    .card {
+      width: 1080px;
+      height: 1080px;
+      background: #ffffff;
+      border-radius: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 80px;
+      position: relative;
+      flex-shrink: 0;
+    }
+
+    .card-inner {
+      width: 100%;
+    }
+
+    /* Header: avatar + nome + handle */
+    .tweet-header {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      margin-bottom: 36px;
+    }
+
+    .avatar {
+      width: 84px;
+      height: 84px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center top;
+      flex-shrink: 0;
+    }
+
+    .avatar-placeholder {
+      width: 84px;
+      height: 84px;
+      border-radius: 50%;
+      background: #e0e0e0;
+      flex-shrink: 0;
+    }
+
+    .tweet-author {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .author-name {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 30px;
+      font-weight: 700;
+      color: #0f1419;
+      line-height: 1.2;
+    }
+
+    .verified {
+      width: 30px;
+      height: 30px;
+      flex-shrink: 0;
+    }
+
+    .author-handle {
+      font-size: 24px;
+      color: #536471;
+      font-weight: 400;
+    }
+
+    /* Tweet text */
+    .tweet-text {
+      font-size: 38px;
+      line-height: 1.5;
+      color: #0f1419;
+      font-weight: 400;
+      white-space: pre-wrap;
+    }
+
+    .tweet-text.large {
+      font-size: 44px;
+    }
+
+    .tweet-text.small {
+      font-size: 32px;
+    }
+
+    /* Post number label */
+    .post-label {
+      color: #fff;
+      font-size: 13px;
+      opacity: 0.4;
+      font-weight: 500;
+      text-align: center;
+      margin-bottom: 8px;
+      letter-spacing: 0.5px;
+    }
+
+    /* Scale for preview */
+    @media (max-width: 1200px) {
+      .card {
+        width: 540px;
+        height: 540px;
+        padding: 40px;
+      }
+      .tweet-text { font-size: 19px; }
+      .tweet-text.large { font-size: 22px; }
+      .tweet-text.small { font-size: 16px; }
+      .author-name { font-size: 15px; }
+      .author-handle { font-size: 12px; }
+      .avatar { width: 42px; height: 42px; }
+      .avatar-placeholder { width: 42px; height: 42px; }
+      .verified { width: 15px; height: 15px; }
+      .tweet-header { gap: 9px; margin-bottom: 18px; }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Posts Tweet — @euleonegrao</h1>
+
+  <div class="grid">
+
+    <!-- POST 1 -->
+    <div>
+      <p class="post-label">POST 1 — Iniciante / Academy lead</p>
+      <div class="card" id="post1">
+        <div class="card-inner">
+          <div class="tweet-header">
+            <img class="avatar" src="assets/leo-profile.jpg" alt="Léo Negrão" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+            <div class="avatar-placeholder" style="display:none"></div>
+            <div class="tweet-author">
+              <div class="author-name">
+                Léo Negrão
+                <svg class="verified" viewBox="0 0 22 22" aria-label="Conta verificada"><path fill="#1d9bf0" d="M20.396 11c-.018-.646-.215-1.275-.57-1.816-.354-.54-.852-.972-1.438-1.246.223-.607.27-1.264.14-1.897-.131-.634-.437-1.218-.882-1.687-.47-.445-1.053-.75-1.687-.882-.633-.13-1.29-.083-1.897.14-.273-.587-.704-1.086-1.245-1.44S11.647 1.62 11 1.604c-.646.017-1.273.213-1.813.568s-.969.854-1.24 1.44c-.608-.223-1.267-.272-1.902-.14-.635.13-1.22.436-1.69.882-.445.47-.749 1.055-.878 1.688-.13.633-.08 1.29.144 1.896-.587.274-1.087.705-1.443 1.245-.356.54-.555 1.17-.574 1.817.02.647.218 1.276.574 1.817.356.54.856.972 1.443 1.245-.224.606-.274 1.263-.144 1.896.13.634.433 1.218.877 1.688.47.443 1.054.747 1.687.878.633.132 1.29.084 1.897-.136.274.586.705 1.084 1.246 1.439.54.354 1.17.551 1.816.569.647-.016 1.276-.213 1.817-.567s.972-.854 1.245-1.44c.604.239 1.266.296 1.903.164.636-.132 1.22-.447 1.68-.907.46-.46.776-1.044.908-1.681s.075-1.299-.165-1.903c.586-.274 1.084-.705 1.439-1.246.354-.54.551-1.17.569-1.816zM9.662 14.85l-3.429-3.428 1.293-1.302 2.072 2.072 4.4-4.794 1.347 1.246z"/></svg>
+              </div>
+              <div class="author-handle">@euleonegrao</div>
+            </div>
+          </div>
+          <div class="tweet-text large">Você não tá sem cliente porque o mercado tá ruim.
+
+Você tá sem cliente porque ninguém sabe que você existe.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- POST 2 -->
+    <div>
+      <p class="post-label">POST 2 — Gestor intermediário / Mentalidade</p>
+      <div class="card" id="post2">
+        <div class="card-inner">
+          <div class="tweet-header">
+            <img class="avatar" src="assets/leo-profile.jpg" alt="Léo Negrão" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+            <div class="avatar-placeholder" style="display:none"></div>
+            <div class="tweet-author">
+              <div class="author-name">Léo Negrão <svg class="verified" viewBox="0 0 22 22"><path fill="#1d9bf0" d="M20.396 11c-.018-.646-.215-1.275-.57-1.816-.354-.54-.852-.972-1.438-1.246.223-.607.27-1.264.14-1.897-.131-.634-.437-1.218-.882-1.687-.47-.445-1.053-.75-1.687-.882-.633-.13-1.29-.083-1.897.14-.273-.587-.704-1.086-1.245-1.44S11.647 1.62 11 1.604c-.646.017-1.273.213-1.813.568s-.969.854-1.24 1.44c-.608-.223-1.267-.272-1.902-.14-.635.13-1.22.436-1.69.882-.445.47-.749 1.055-.878 1.688-.13.633-.08 1.29.144 1.896-.587.274-1.087.705-1.443 1.245-.356.54-.555 1.17-.574 1.817.02.647.218 1.276.574 1.817.356.54.856.972 1.443 1.245-.224.606-.274 1.263-.144 1.896.13.634.433 1.218.877 1.688.47.443 1.054.747 1.687.878.633.132 1.29.084 1.897-.136.274.586.705 1.084 1.246 1.439.54.354 1.17.551 1.816.569.647-.016 1.276-.213 1.817-.567s.972-.854 1.245-1.44c.604.239 1.266.296 1.903.164.636-.132 1.22-.447 1.68-.907.46-.46.776-1.044.908-1.681s.075-1.299-.165-1.903c.586-.274 1.084-.705 1.439-1.246.354-.54.551-1.17.569-1.816zM9.662 14.85l-3.429-3.428 1.293-1.302 2.072 2.072 4.4-4.794 1.347 1.246z"/></svg></div>
+              <div class="author-handle">@euleonegrao</div>
+            </div>
+          </div>
+          <div class="tweet-text large">Gestor que reclama do cliente é gestor que ainda não entende que o problema é o processo.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- POST 3 -->
+    <div>
+      <p class="post-label">POST 3 — Hormozi adaptado / Autoridade</p>
+      <div class="card" id="post3">
+        <div class="card-inner">
+          <div class="tweet-header">
+            <img class="avatar" src="assets/leo-profile.jpg" alt="Léo Negrão" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+            <div class="avatar-placeholder" style="display:none"></div>
+            <div class="tweet-author">
+              <div class="author-name">Léo Negrão <svg class="verified" viewBox="0 0 22 22"><path fill="#1d9bf0" d="M20.396 11c-.018-.646-.215-1.275-.57-1.816-.354-.54-.852-.972-1.438-1.246.223-.607.27-1.264.14-1.897-.131-.634-.437-1.218-.882-1.687-.47-.445-1.053-.75-1.687-.882-.633-.13-1.29-.083-1.897.14-.273-.587-.704-1.086-1.245-1.44S11.647 1.62 11 1.604c-.646.017-1.273.213-1.813.568s-.969.854-1.24 1.44c-.608-.223-1.267-.272-1.902-.14-.635.13-1.22.436-1.69.882-.445.47-.749 1.055-.878 1.688-.13.633-.08 1.29.144 1.896-.587.274-1.087.705-1.443 1.245-.356.54-.555 1.17-.574 1.817.02.647.218 1.276.574 1.817.356.54.856.972 1.443 1.245-.224.606-.274 1.263-.144 1.896.13.634.433 1.218.877 1.688.47.443 1.054.747 1.687.878.633.132 1.29.084 1.897-.136.274.586.705 1.084 1.246 1.439.54.354 1.17.551 1.816.569.647-.016 1.276-.213 1.817-.567s.972-.854 1.245-1.44c.604.239 1.266.296 1.903.164.636-.132 1.22-.447 1.68-.907.46-.46.776-1.044.908-1.681s.075-1.299-.165-1.903c.586-.274 1.084-.705 1.439-1.246.354-.54.551-1.17.569-1.816zM9.662 14.85l-3.429-3.428 1.293-1.302 2.072 2.072 4.4-4.794 1.347 1.246z"/></svg></div>
+              <div class="author-handle">@euleonegrao</div>
+            </div>
+          </div>
+          <div class="tweet-text large">Toda conta que gerenciei mal tinha um problema em comum.
+
+Eu achava que mais verba resolvia.
+
+Não resolvia.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- POST 4 -->
+    <div>
+      <p class="post-label">POST 4 — Empresário / Agência lead</p>
+      <div class="card" id="post4">
+        <div class="card-inner">
+          <div class="tweet-header">
+            <img class="avatar" src="assets/leo-profile.jpg" alt="Léo Negrão" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+            <div class="avatar-placeholder" style="display:none"></div>
+            <div class="tweet-author">
+              <div class="author-name">Léo Negrão <svg class="verified" viewBox="0 0 22 22"><path fill="#1d9bf0" d="M20.396 11c-.018-.646-.215-1.275-.57-1.816-.354-.54-.852-.972-1.438-1.246.223-.607.27-1.264.14-1.897-.131-.634-.437-1.218-.882-1.687-.47-.445-1.053-.75-1.687-.882-.633-.13-1.29-.083-1.897.14-.273-.587-.704-1.086-1.245-1.44S11.647 1.62 11 1.604c-.646.017-1.273.213-1.813.568s-.969.854-1.24 1.44c-.608-.223-1.267-.272-1.902-.14-.635.13-1.22.436-1.69.882-.445.47-.749 1.055-.878 1.688-.13.633-.08 1.29.144 1.896-.587.274-1.087.705-1.443 1.245-.356.54-.555 1.17-.574 1.817.02.647.218 1.276.574 1.817.356.54.856.972 1.443 1.245-.224.606-.274 1.263-.144 1.896.13.634.433 1.218.877 1.688.47.443 1.054.747 1.687.878.633.132 1.29.084 1.897-.136.274.586.705 1.084 1.246 1.439.54.354 1.17.551 1.816.569.647-.016 1.276-.213 1.817-.567s.972-.854 1.245-1.44c.604.239 1.266.296 1.903.164.636-.132 1.22-.447 1.68-.907.46-.46.776-1.044.908-1.681s.075-1.299-.165-1.903c.586-.274 1.084-.705 1.439-1.246.354-.54.551-1.17.569-1.816zM9.662 14.85l-3.429-3.428 1.293-1.302 2.072 2.072 4.4-4.794 1.347 1.246z"/></svg></div>
+              <div class="author-handle">@euleonegrao</div>
+            </div>
+          </div>
+          <div class="tweet-text large">Seu concorrente não tá ganhando mais porque é melhor.
+
+Ele tá ganhando mais porque aparece mais.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- POST 5 -->
+    <div>
+      <p class="post-label">POST 5 — Minimalista / Impacto</p>
+      <div class="card" id="post5">
+        <div class="card-inner">
+          <div class="tweet-header">
+            <img class="avatar" src="assets/leo-profile.jpg" alt="Léo Negrão" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+            <div class="avatar-placeholder" style="display:none"></div>
+            <div class="tweet-author">
+              <div class="author-name">Léo Negrão <svg class="verified" viewBox="0 0 22 22"><path fill="#1d9bf0" d="M20.396 11c-.018-.646-.215-1.275-.57-1.816-.354-.54-.852-.972-1.438-1.246.223-.607.27-1.264.14-1.897-.131-.634-.437-1.218-.882-1.687-.47-.445-1.053-.75-1.687-.882-.633-.13-1.29-.083-1.897.14-.273-.587-.704-1.086-1.245-1.44S11.647 1.62 11 1.604c-.646.017-1.273.213-1.813.568s-.969.854-1.24 1.44c-.608-.223-1.267-.272-1.902-.14-.635.13-1.22.436-1.69.882-.445.47-.749 1.055-.878 1.688-.13.633-.08 1.29.144 1.896-.587.274-1.087.705-1.443 1.245-.356.54-.555 1.17-.574 1.817.02.647.218 1.276.574 1.817.356.54.856.972 1.443 1.245-.224.606-.274 1.263-.144 1.896.13.634.433 1.218.877 1.688.47.443 1.054.747 1.687.878.633.132 1.29.084 1.897-.136.274.586.705 1.084 1.246 1.439.54.354 1.17.551 1.816.569.647-.016 1.276-.213 1.817-.567s.972-.854 1.245-1.44c.604.239 1.266.296 1.903.164.636-.132 1.22-.447 1.68-.907.46-.46.776-1.044.908-1.681s.075-1.299-.165-1.903c.586-.274 1.084-.705 1.439-1.246.354-.54.551-1.17.569-1.816zM9.662 14.85l-3.429-3.428 1.293-1.302 2.072 2.072 4.4-4.794 1.347 1.246z"/></svg></div>
+              <div class="author-handle">@euleonegrao</div>
+            </div>
+          </div>
+          <div class="tweet-text large">Resultado ruim com orçamento alto é diagnóstico, não azar.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- POST 6 -->
+    <div>
+      <p class="post-label">POST 6 — Iniciante / Academy</p>
+      <div class="card" id="post6">
+        <div class="card-inner">
+          <div class="tweet-header">
+            <img class="avatar" src="assets/leo-profile.jpg" alt="Léo Negrão" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+            <div class="avatar-placeholder" style="display:none"></div>
+            <div class="tweet-author">
+              <div class="author-name">Léo Negrão <svg class="verified" viewBox="0 0 22 22"><path fill="#1d9bf0" d="M20.396 11c-.018-.646-.215-1.275-.57-1.816-.354-.54-.852-.972-1.438-1.246.223-.607.27-1.264.14-1.897-.131-.634-.437-1.218-.882-1.687-.47-.445-1.053-.75-1.687-.882-.633-.13-1.29-.083-1.897.14-.273-.587-.704-1.086-1.245-1.44S11.647 1.62 11 1.604c-.646.017-1.273.213-1.813.568s-.969.854-1.24 1.44c-.608-.223-1.267-.272-1.902-.14-.635.13-1.22.436-1.69.882-.445.47-.749 1.055-.878 1.688-.13.633-.08 1.29.144 1.896-.587.274-1.087.705-1.443 1.245-.356.54-.555 1.17-.574 1.817.02.647.218 1.276.574 1.817.356.54.856.972 1.443 1.245-.224.606-.274 1.263-.144 1.896.13.634.433 1.218.877 1.688.47.443 1.054.747 1.687.878.633.132 1.29.084 1.897-.136.274.586.705 1.084 1.246 1.439.54.354 1.17.551 1.816.569.647-.016 1.276-.213 1.817-.567s.972-.854 1.245-1.44c.604.239 1.266.296 1.903.164.636-.132 1.22-.447 1.68-.907.46-.46.776-1.044.908-1.681s.075-1.299-.165-1.903c.586-.274 1.084-.705 1.439-1.246.354-.54.551-1.17.569-1.816zM9.662 14.85l-3.429-3.428 1.293-1.302 2.072 2.072 4.4-4.794 1.347 1.246z"/></svg></div>
+              <div class="author-handle">@euleonegrao</div>
+            </div>
+          </div>
+          <div class="tweet-text large">A maioria dos gestores não precisa de mais cursos.
+
+Precisa de mais um cliente.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- POST 7 -->
+    <div>
+      <p class="post-label">POST 7 — Hormozi / Filosófico BR</p>
+      <div class="card" id="post7">
+        <div class="card-inner">
+          <div class="tweet-header">
+            <img class="avatar" src="assets/leo-profile.jpg" alt="Léo Negrão" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+            <div class="avatar-placeholder" style="display:none"></div>
+            <div class="tweet-author">
+              <div class="author-name">Léo Negrão <svg class="verified" viewBox="0 0 22 22"><path fill="#1d9bf0" d="M20.396 11c-.018-.646-.215-1.275-.57-1.816-.354-.54-.852-.972-1.438-1.246.223-.607.27-1.264.14-1.897-.131-.634-.437-1.218-.882-1.687-.47-.445-1.053-.75-1.687-.882-.633-.13-1.29-.083-1.897.14-.273-.587-.704-1.086-1.245-1.44S11.647 1.62 11 1.604c-.646.017-1.273.213-1.813.568s-.969.854-1.24 1.44c-.608-.223-1.267-.272-1.902-.14-.635.13-1.22.436-1.69.882-.445.47-.749 1.055-.878 1.688-.13.633-.08 1.29.144 1.896-.587.274-1.087.705-1.443 1.245-.356.54-.555 1.17-.574 1.817.02.647.218 1.276.574 1.817.356.54.856.972 1.443 1.245-.224.606-.274 1.263-.144 1.896.13.634.433 1.218.877 1.688.47.443 1.054.747 1.687.878.633.132 1.29.084 1.897-.136.274.586.705 1.084 1.246 1.439.54.354 1.17.551 1.816.569.647-.016 1.276-.213 1.817-.567s.972-.854 1.245-1.44c.604.239 1.266.296 1.903.164.636-.132 1.22-.447 1.68-.907.46-.46.776-1.044.908-1.681s.075-1.299-.165-1.903c.586-.274 1.084-.705 1.439-1.246.354-.54.551-1.17.569-1.816zM9.662 14.85l-3.429-3.428 1.293-1.302 2.072 2.072 4.4-4.794 1.347 1.246z"/></svg></div>
+              <div class="author-handle">@euleonegrao</div>
+            </div>
+          </div>
+          <div class="tweet-text large">Tráfego pago não é custo.
+
+É o preço que você paga por não ser indicado suficiente.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- POST 8 -->
+    <div>
+      <p class="post-label">POST 8 — Gestor / Autoridade</p>
+      <div class="card" id="post8">
+        <div class="card-inner">
+          <div class="tweet-header">
+            <img class="avatar" src="assets/leo-profile.jpg" alt="Léo Negrão" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+            <div class="avatar-placeholder" style="display:none"></div>
+            <div class="tweet-author">
+              <div class="author-name">Léo Negrão <svg class="verified" viewBox="0 0 22 22"><path fill="#1d9bf0" d="M20.396 11c-.018-.646-.215-1.275-.57-1.816-.354-.54-.852-.972-1.438-1.246.223-.607.27-1.264.14-1.897-.131-.634-.437-1.218-.882-1.687-.47-.445-1.053-.75-1.687-.882-.633-.13-1.29-.083-1.897.14-.273-.587-.704-1.086-1.245-1.44S11.647 1.62 11 1.604c-.646.017-1.273.213-1.813.568s-.969.854-1.24 1.44c-.608-.223-1.267-.272-1.902-.14-.635.13-1.22.436-1.69.882-.445.47-.749 1.055-.878 1.688-.13.633-.08 1.29.144 1.896-.587.274-1.087.705-1.443 1.245-.356.54-.555 1.17-.574 1.817.02.647.218 1.276.574 1.817.356.54.856.972 1.443 1.245-.224.606-.274 1.263-.144 1.896.13.634.433 1.218.877 1.688.47.443 1.054.747 1.687.878.633.132 1.29.084 1.897-.136.274.586.705 1.084 1.246 1.439.54.354 1.17.551 1.816.569.647-.016 1.276-.213 1.817-.567s.972-.854 1.245-1.44c.604.239 1.266.296 1.903.164.636-.132 1.22-.447 1.68-.907.46-.46.776-1.044.908-1.681s.075-1.299-.165-1.903c.586-.274 1.084-.705 1.439-1.246.354-.54.551-1.17.569-1.816zM9.662 14.85l-3.429-3.428 1.293-1.302 2.072 2.072 4.4-4.794 1.347 1.246z"/></svg></div>
+              <div class="author-handle">@euleonegrao</div>
+            </div>
+          </div>
+          <div class="tweet-text large">Parei de cobrar hora.
+
+Comecei a cobrar por resultado.
+
+Meu cliente parou de questionar preço.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- POST 9 -->
+    <div>
+      <p class="post-label">POST 9 — Empresário</p>
+      <div class="card" id="post9">
+        <div class="card-inner">
+          <div class="tweet-header">
+            <img class="avatar" src="assets/leo-profile.jpg" alt="Léo Negrão" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+            <div class="avatar-placeholder" style="display:none"></div>
+            <div class="tweet-author">
+              <div class="author-name">Léo Negrão <svg class="verified" viewBox="0 0 22 22"><path fill="#1d9bf0" d="M20.396 11c-.018-.646-.215-1.275-.57-1.816-.354-.54-.852-.972-1.438-1.246.223-.607.27-1.264.14-1.897-.131-.634-.437-1.218-.882-1.687-.47-.445-1.053-.75-1.687-.882-.633-.13-1.29-.083-1.897.14-.273-.587-.704-1.086-1.245-1.44S11.647 1.62 11 1.604c-.646.017-1.273.213-1.813.568s-.969.854-1.24 1.44c-.608-.223-1.267-.272-1.902-.14-.635.13-1.22.436-1.69.882-.445.47-.749 1.055-.878 1.688-.13.633-.08 1.29.144 1.896-.587.274-1.087.705-1.443 1.245-.356.54-.555 1.17-.574 1.817.02.647.218 1.276.574 1.817.356.54.856.972 1.443 1.245-.224.606-.274 1.263-.144 1.896.13.634.433 1.218.877 1.688.47.443 1.054.747 1.687.878.633.132 1.29.084 1.897-.136.274.586.705 1.084 1.246 1.439.54.354 1.17.551 1.816.569.647-.016 1.276-.213 1.817-.567s.972-.854 1.245-1.44c.604.239 1.266.296 1.903.164.636-.132 1.22-.447 1.68-.907.46-.46.776-1.044.908-1.681s.075-1.299-.165-1.903c.586-.274 1.084-.705 1.439-1.246.354-.54.551-1.17.569-1.816zM9.662 14.85l-3.429-3.428 1.293-1.302 2.072 2.072 4.4-4.794 1.347 1.246z"/></svg></div>
+              <div class="author-handle">@euleonegrao</div>
+            </div>
+          </div>
+          <div class="tweet-text">Se você já contratou mais de 5 gestores ou agências e demitiu todos —
+
+em algum momento vale parar e perguntar: o problema tá em quem você contrata, ou em como a sua empresa funciona?</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- POST 10 -->
+    <div>
+      <p class="post-label">POST 10 — Frases de impacto / Viral</p>
+      <div class="card" id="post10">
+        <div class="card-inner">
+          <div class="tweet-header">
+            <img class="avatar" src="assets/leo-profile.jpg" alt="Léo Negrão" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+            <div class="avatar-placeholder" style="display:none"></div>
+            <div class="tweet-author">
+              <div class="author-name">Léo Negrão <svg class="verified" viewBox="0 0 22 22"><path fill="#1d9bf0" d="M20.396 11c-.018-.646-.215-1.275-.57-1.816-.354-.54-.852-.972-1.438-1.246.223-.607.27-1.264.14-1.897-.131-.634-.437-1.218-.882-1.687-.47-.445-1.053-.75-1.687-.882-.633-.13-1.29-.083-1.897.14-.273-.587-.704-1.086-1.245-1.44S11.647 1.62 11 1.604c-.646.017-1.273.213-1.813.568s-.969.854-1.24 1.44c-.608-.223-1.267-.272-1.902-.14-.635.13-1.22.436-1.69.882-.445.47-.749 1.055-.878 1.688-.13.633-.08 1.29.144 1.896-.587.274-1.087.705-1.443 1.245-.356.54-.555 1.17-.574 1.817.02.647.218 1.276.574 1.817.356.54.856.972 1.443 1.245-.224.606-.274 1.263-.144 1.896.13.634.433 1.218.877 1.688.47.443 1.054.747 1.687.878.633.132 1.29.084 1.897-.136.274.586.705 1.084 1.246 1.439.54.354 1.17.551 1.816.569.647-.016 1.276-.213 1.817-.567s.972-.854 1.245-1.44c.604.239 1.266.296 1.903.164.636-.132 1.22-.447 1.68-.907.46-.46.776-1.044.908-1.681s.075-1.299-.165-1.903c.586-.274 1.084-.705 1.439-1.246.354-.54.551-1.17.569-1.816zM9.662 14.85l-3.429-3.428 1.293-1.302 2.072 2.072 4.4-4.794 1.347 1.246z"/></svg></div>
+              <div class="author-handle">@euleonegrao</div>
+            </div>
+          </div>
+          <div class="tweet-text large">Não existe tráfego pago ruim.
+
+Existe oferta que o mercado não quer.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- POST 11 -->
+    <div>
+      <p class="post-label">POST 11 — Mentalidade / Diagnóstico</p>
+      <div class="card" id="post11">
+        <div class="card-inner">
+          <div class="tweet-header">
+            <img class="avatar" src="assets/leo-profile.jpg" alt="Léo Negrão" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+            <div class="avatar-placeholder" style="display:none"></div>
+            <div class="tweet-author">
+              <div class="author-name">Léo Negrão <svg class="verified" viewBox="0 0 22 22"><path fill="#1d9bf0" d="M20.396 11c-.018-.646-.215-1.275-.57-1.816-.354-.54-.852-.972-1.438-1.246.223-.607.27-1.264.14-1.897-.131-.634-.437-1.218-.882-1.687-.47-.445-1.053-.75-1.687-.882-.633-.13-1.29-.083-1.897.14-.273-.587-.704-1.086-1.245-1.44S11.647 1.62 11 1.604c-.646.017-1.273.213-1.813.568s-.969.854-1.24 1.44c-.608-.223-1.267-.272-1.902-.14-.635.13-1.22.436-1.69.882-.445.47-.749 1.055-.878 1.688-.13.633-.08 1.29.144 1.896-.587.274-1.087.705-1.443 1.245-.356.54-.555 1.17-.574 1.817.02.647.218 1.276.574 1.817.356.54.856.972 1.443 1.245-.224.606-.274 1.263-.144 1.896.13.634.433 1.218.877 1.688.47.443 1.054.747 1.687.878.633.132 1.29.084 1.897-.136.274.586.705 1.084 1.246 1.439.54.354 1.17.551 1.816.569.647-.016 1.276-.213 1.817-.567s.972-.854 1.245-1.44c.604.239 1.266.296 1.903.164.636-.132 1.22-.447 1.68-.907.46-.46.776-1.044.908-1.681s.075-1.299-.165-1.903c.586-.274 1.084-.705 1.439-1.246.354-.54.551-1.17.569-1.816zM9.662 14.85l-3.429-3.428 1.293-1.302 2.072 2.072 4.4-4.794 1.347 1.246z"/></svg></div>
+              <div class="author-handle">@euleonegrao</div>
+            </div>
+          </div>
+          <div class="tweet-text">Criativo bom não salva oferta ruim.
+
+Copy boa não salva produto ruim.
+
+Tráfego pago não salva negócio ruim.
+
+A ferramenta nunca é o problema.</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>

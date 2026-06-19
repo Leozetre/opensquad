@@ -1,0 +1,45 @@
+squad:
+  id: instagram-carrossel
+  name: Squad Instagram Carrossel
+  description: >
+    Produz carrosséis de alta performance para o Instagram do Ecossistema Minimal.
+    Pipeline completo: briefing estratégico → redação → design → revisão.
+    Especializado em tráfego pago, gestão de campanhas e marketing imobiliário.
+  mode: alta-performance
+  language: pt-BR
+  created: "2026-03-25"
+
+  investigation:
+    enriched: true
+    profiles_analyzed: 7
+    date: "2026-03-25"
+    dir: squads/instagram-carrossel/_investigations
+
+skills:
+  - web_search
+  - web_fetch
+  - instagram-publisher
+
+data:
+  - pipeline/data/research-brief.md
+  - pipeline/data/domain-framework.md
+  - pipeline/data/quality-criteria.md
+  - pipeline/data/output-examples.md
+  - pipeline/data/anti-patterns.md
+  - pipeline/data/tone-of-voice.md
+
+pipeline:
+  steps:
+    - step-00-rafael-radar
+    - step-01-topic-checkpoint
+    - step-02-beatriz-briefing
+    - step-03-angle-checkpoint
+    - step-04-carlos-hooks
+    - step-05-hook-checkpoint
+    - step-06-carlos-carrossel
+    - step-07-content-checkpoint
+    - step-08-debora-slides
+    - step-09-visual-checkpoint
+    - step-10-renata-review
+    - step-11-final-checkpoint
+    - step-12-paulo-publisher

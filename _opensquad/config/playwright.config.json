@@ -1,11 +1,11 @@
 {
   "browser": {
     "browserName": "chromium",
+    "channel": "chrome",
     "isolated": false,
-    "userDataDir": "_opensquad/_browser_profile",
+    "userDataDir": "_opensquad/_playwright_profile",
     "launchOptions": {
-      "headless": true,
-      "channel": "chrome"
+      "headless": false
     }
   }
 }

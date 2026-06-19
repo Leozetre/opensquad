@@ -1,0 +1,7 @@
+id,displayName,icon,path,role
+rafael-radar,Rafael Radar,🔍,./agents/rafael-radar.agent.md,Pesquisador de Inteligência de Conteúdo
+beatriz-briefing,Beatriz Briefing,📋,./agents/beatriz-briefing.agent.md,Estrategista de Conteúdo
+carlos-carrossel,Carlos Carrossel,✍️,./agents/carlos-carrossel.agent.md,Redator de Carrossel
+debora-design,Débora Design,🎨,./agents/debora-design.agent.md,Designer Visual
+renata-revisao,Renata Revisão,✅,./agents/renata-revisao.agent.md,Revisora de Qualidade
+paulo-publisher,Paulo Publisher,🚀,./agents/paulo-publisher.agent.md,Publicador no Instagram
